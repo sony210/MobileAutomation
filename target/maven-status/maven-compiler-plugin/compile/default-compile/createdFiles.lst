@@ -1,0 +1,9 @@
+CoreJavaForAppium\utils\ExtentReporterNG.class
+CoreJavaForAppium\pageObjects\android\FormPage.class
+CoreJavaForAppium\utils\AndroidActions.class
+CoreJavaForAppium\utils\AppiumUtils.class
+CoreJavaForAppium\pageObjects\android\CartPage.class
+CoreJavaForAppium\pageObjects\android\MethodsDemo.class
+CoreJavaForAppium\pageObjects\android\ProductCatalogue.class
+CoreJavaForAppium\pageObjects\android\MethodsDemo2.class
+CoreJavaForAppium\utils\AppiumUtils$1.class
